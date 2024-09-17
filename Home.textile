@@ -1,0 +1,4 @@
+Welcome to the git-remote-add-origin-https-github.com-15049267-Shanepoultonmail-gmail wiki!
+git remote add origin https://github.com/15049267/Shanepoultonmail-gmail.com.git
+git branch -M main
+git push -u origin maingit push -u origin maingit branch -M mainhttps://github.com/15049267/Shanepoultonmail-gmail.com.git
